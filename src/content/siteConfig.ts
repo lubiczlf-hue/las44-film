@@ -142,7 +142,7 @@ export const siteConfig: SiteConfig = {
       'Dwa dni po bitwie, 2 września 1944 roku, niemieccy żołnierze zamordowali w pobliskim Lipniaku-Majoracie 448 cywilów. Była to akcja odwetowa za działania Armii Krajowej w rejonie Długosiodła.',
     ],
     quote:
-      '„Las ’44” to autorski film fabularny inspirowany rozmowami z moim dziadkiem Jerzym Godwodem ps. „Słoma” oraz jego zapisanymi wspomnieniami. Jerzy był żołnierzem Armii Krajowej i uczestnikiem bitwy pod Pecynką. Film czerpie z jego świadectwa i wydarzeń sierpnia 1944 roku, ale nie jest dosłowną ekranizacją jego zapisków.',
+      '„Las ’44” to autorski film fabularny inspirowany rozmowami z moim dziadkiem Jerzym Godwodem ps. „Słoma” oraz jego zapisanymi wspomnieniami. Jerzy był żołnierzem Armii Krajowej i uczestnikiem bitwy pod Pecynką.',
   },
   oneTake: {
     heading: 'Jedno nieprzerwane ujęcie.',
@@ -268,7 +268,7 @@ export const siteConfig: SiteConfig = {
       status: 'pending-content',
       title: 'Dlaczego powstaje ten film?',
       answer: [
-        '„Las ’44” wyrasta z rozmów z moim dziadkiem Jerzym Godwodem ps. „Słoma” i jego zapisanych wspomnień, ale opowiada autorską fabułę, a nie dosłownie odtwarza jego zapiski. Bitwa pod Pecynką była jednym z najkrwawszych starć partyzanckich w regionie, a mimo to jej historia pozostaje niemal nieznana. Chcemy ocalić pamięć o młodych ludziach, którzy walczyli i oddawali życie za wolną Polskę.',
+        '„Las ’44” wyrasta z rozmów z moim dziadkiem Jerzym Godwodem ps. „Słoma” i jego zapisanych wspomnień. Te świadectwa zainspirowały nas do stworzenia autorskiej opowieści. Bitwa pod Pecynką była jednym z najkrwawszych starć partyzanckich w regionie, a mimo to jej historia pozostaje niemal nieznana. Chcemy ocalić pamięć o młodych ludziach, którzy walczyli i oddawali życie za wolną Polskę.',
         'Wierzymy, że takie filmy są dziś szczególnie potrzebne. Przypominają o odwadze, poświęceniu, odpowiedzialności i wartościach, które powinny być przekazywane kolejnym pokoleniom. Postawy ludzi, którzy również dzisiaj potrafią wykazać się niezwykłą odwagą, pokazują, jak ważne są te wartości.',
         'Chcemy stworzyć pierwszy w Polsce pełnometrażowy film wojenny zrealizowany w jednym nieprzerwanym ujęciu, bez ani jednego cięcia. To ambitne przedsięwzięcie artystyczne i techniczne, ale przede wszystkim historia, która zasługuje na opowiedzenie.',
       ].join('\n\n'),
