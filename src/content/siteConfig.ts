@@ -109,7 +109,7 @@ export const siteConfig: SiteConfig = {
     { label: 'Patroni i sponsorzy', href: '#patroni' },
   ],
   hero: {
-    eyebrow: 'Film fabularny oparty na prawdziwych wydarzeniach',
+    eyebrow: 'Film fabularny inspirowany prawdziwymi wydarzeniami',
     headline: 'Bitwa pod Pecynką — pierwszy taki film wojenny w Polsce, opowiedziany w jednym nieprzerwanym ujęciu.',
     description:
       'Podczas niemieckiej obławy na żołnierzy AK w Puszczy Białej osiemnastoletni partyzant sparaliżowany moralnymi wątpliwościami musi zabić pierwszy raz, by wydostać się z oblężenia i ocalić przyjaciela.',
@@ -142,7 +142,7 @@ export const siteConfig: SiteConfig = {
       'Dwa dni po bitwie, 2 września 1944 roku, niemieccy żołnierze zamordowali w pobliskim Lipniaku-Majoracie 448 cywilów. Była to akcja odwetowa za działania Armii Krajowej w rejonie Długosiodła.',
     ],
     quote:
-      'Treatment powstał na bazie rozmów z moim dziadkiem Jerzym i jego zapisanych wspomnień – te osobiste świadectwa stały się fundamentem opowieści.',
+      '„Las ’44” to autorski film fabularny inspirowany rozmowami z moim dziadkiem Jerzym Godwodem ps. „Słoma” oraz jego zapisanymi wspomnieniami. Jerzy był żołnierzem Armii Krajowej i uczestnikiem bitwy pod Pecynką. Film czerpie z jego świadectwa i wydarzeń sierpnia 1944 roku, ale nie jest dosłowną ekranizacją jego zapisków.',
   },
   oneTake: {
     heading: 'Jedno nieprzerwane ujęcie.',
@@ -176,7 +176,7 @@ export const siteConfig: SiteConfig = {
       role: 'Pomysłodawca, operator i producent',
       bio: [
         'Kształcił się na Wydziale Operatorskim Szkoły Filmowej w Łodzi oraz w Warszawskiej Szkole Reklamy. Realizował filmy fabularne, dokumentalne i reklamowe w Polsce i za granicą.',
-        'Wspomnienia dziadka Jerzego stały się dla Franciszka początkiem osobistej opowieści o chłopaku, którego wojna zmusza do dorosłości.',
+        'Rozmowy z dziadkiem Jerzym Godwodem i jego zapisane wspomnienia stały się dla Franciszka inspiracją do autorskiego filmu o młodych ludziach, których wojna zmusza do dorosłości.',
       ],
       image: '/media/creator.jpg',
     },
@@ -268,7 +268,7 @@ export const siteConfig: SiteConfig = {
       status: 'pending-content',
       title: 'Dlaczego powstaje ten film?',
       answer: [
-        'Bitwa pod Pecynką była jednym z najkrwawszych starć partyzanckich w regionie, a mimo to jej historia pozostaje niemal nieznana. Chcemy ocalić pamięć o młodych ludziach, którzy walczyli i oddawali życie za wolną Polskę.',
+        '„Las ’44” wyrasta z rozmów z moim dziadkiem Jerzym Godwodem ps. „Słoma” i jego zapisanych wspomnień, ale opowiada autorską fabułę, a nie dosłownie odtwarza jego zapiski. Bitwa pod Pecynką była jednym z najkrwawszych starć partyzanckich w regionie, a mimo to jej historia pozostaje niemal nieznana. Chcemy ocalić pamięć o młodych ludziach, którzy walczyli i oddawali życie za wolną Polskę.',
         'Wierzymy, że takie filmy są dziś szczególnie potrzebne. Przypominają o odwadze, poświęceniu, odpowiedzialności i wartościach, które powinny być przekazywane kolejnym pokoleniom. Postawy ludzi, którzy również dzisiaj potrafią wykazać się niezwykłą odwagą, pokazują, jak ważne są te wartości.',
         'Chcemy stworzyć pierwszy w Polsce pełnometrażowy film wojenny zrealizowany w jednym nieprzerwanym ujęciu, bez ani jednego cięcia. To ambitne przedsięwzięcie artystyczne i techniczne, ale przede wszystkim historia, która zasługuje na opowiedzenie.',
       ].join('\n\n'),

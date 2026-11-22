@@ -30,7 +30,7 @@ export const englishSiteConfig: SiteConfig = {
       'About 60 Home Army soldiers died at Pecynka, including prisoners executed by the Germans. Their sacrifice became a symbol of steadfastness and courage in the fight for Poland’s independence. The remains of soldiers buried in a mass grave near the forester’s lodge were exhumed and moved to the parish cemetery in Ostrów Mazowiecka.',
       'Two days after the battle, on 2 September 1944, German soldiers murdered 448 civilians in nearby Lipniak-Majorat. It was a reprisal for Home Army operations in the Długosiodło area.',
     ],
-    quote: 'The film treatment grew out of conversations with my grandfather Jerzy and his written recollections. These personal testimonies became the foundation of the story.',
+    quote: 'LAS 44 is an original feature film inspired by conversations with my grandfather, Jerzy Godwod, known as “Słoma”, and by his written recollections. Jerzy was a Home Army soldier who fought in the Battle of Pecynka. The film draws on his testimony and the events of August 1944, but is not a literal adaptation of his writings.',
   },
   oneTake: {
     heading: 'One continuous shot.',
@@ -60,7 +60,7 @@ export const englishSiteConfig: SiteConfig = {
       role: 'Originator, cinematographer and producer',
       bio: [
         'He studied cinematography at the Łódź Film School and at the Warsaw School of Advertising. He has worked on fiction films, documentaries and commercials in Poland and abroad.',
-        'His grandfather Jerzy’s recollections became the starting point for Franciszek’s personal story of a boy forced to grow up by war.',
+        'Conversations with his grandfather Jerzy Godwod and his written recollections inspired Franciszek to develop an original film about young people forced to grow up by war.',
       ],
     },
     {
@@ -124,7 +124,7 @@ export const englishSiteConfig: SiteConfig = {
       status: 'pending-content',
       title: 'Why are you making this film?',
       answer: [
-        'The Battle of Pecynka was one of the bloodiest partisan battles in the region, yet its story remains largely unknown. We want to preserve the memory of the young people who fought and gave their lives for a free Poland.',
+        'LAS 44 grew out of conversations with my grandfather Jerzy Godwod, known as “Słoma”, and his written recollections, but tells an original story rather than literally recreating his writings. The Battle of Pecynka was one of the bloodiest partisan battles in the region, yet its story remains largely unknown. We want to preserve the memory of the young people who fought and gave their lives for a free Poland.',
         'We believe films like this are especially needed today. They remind us of courage, sacrifice, responsibility and values that should be passed on to future generations. People who show extraordinary courage even today demonstrate how important those values remain.',
         'We want to make Poland’s first feature-length war film told in one continuous shot, without a single cut. It is an ambitious artistic and technical undertaking, but above all a story that deserves to be told.',
       ].join('\n\n'),
