@@ -268,7 +268,7 @@ export const siteConfig: SiteConfig = {
       status: 'pending-content',
       title: 'Dlaczego powstaje ten film?',
       answer: [
-        '„Las ’44” wyrasta z rozmów z moim dziadkiem Jerzym Godwodem ps. „Słoma” i jego zapisanych wspomnień. Te świadectwa zainspirowały nas do stworzenia autorskiej opowieści. Bitwa pod Pecynką była jednym z najkrwawszych starć partyzanckich w regionie, a mimo to jej historia pozostaje niemal nieznana. Chcemy ocalić pamięć o młodych ludziach, którzy walczyli i oddawali życie za wolną Polskę.',
+        'Bitwa pod Pecynką była jednym z najkrwawszych starć partyzanckich w regionie, a mimo to jej historia pozostaje niemal nieznana. Chcemy ocalić pamięć o młodych ludziach, którzy walczyli i oddawali życie za wolną Polskę.',
         'Wierzymy, że takie filmy są dziś szczególnie potrzebne. Przypominają o odwadze, poświęceniu, odpowiedzialności i wartościach, które powinny być przekazywane kolejnym pokoleniom. Postawy ludzi, którzy również dzisiaj potrafią wykazać się niezwykłą odwagą, pokazują, jak ważne są te wartości.',
         'Chcemy stworzyć pierwszy w Polsce pełnometrażowy film wojenny zrealizowany w jednym nieprzerwanym ujęciu, bez ani jednego cięcia. To ambitne przedsięwzięcie artystyczne i techniczne, ale przede wszystkim historia, która zasługuje na opowiedzenie.',
       ].join('\n\n'),

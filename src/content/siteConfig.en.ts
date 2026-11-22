@@ -124,7 +124,7 @@ export const englishSiteConfig: SiteConfig = {
       status: 'pending-content',
       title: 'Why are you making this film?',
       answer: [
-        'LAS 44 grew out of conversations with my grandfather Jerzy Godwod, known as “Słoma”, and his written recollections. His testimony inspired us to create an original story. The Battle of Pecynka was one of the bloodiest partisan battles in the region, yet its story remains largely unknown. We want to preserve the memory of the young people who fought and gave their lives for a free Poland.',
+        'The Battle of Pecynka was one of the bloodiest partisan battles in the region, yet its story remains largely unknown. We want to preserve the memory of the young people who fought and gave their lives for a free Poland.',
         'We believe films like this are especially needed today. They remind us of courage, sacrifice, responsibility and values that should be passed on to future generations. People who show extraordinary courage even today demonstrate how important those values remain.',
         'We want to make Poland’s first feature-length war film told in one continuous shot, without a single cut. It is an ambitious artistic and technical undertaking, but above all a story that deserves to be told.',
       ].join('\n\n'),
