@@ -9,6 +9,7 @@ test('published HTML includes the film and Pecynka history before JavaScript run
   assert.match(root, /LAS 44/)
   assert.match(root, /Bitwa pod Pecynką/)
   assert.match(root, /Puszczy Białej/)
+  assert.match(html, /Stowarzyszenie Obrazy Historii/)
 })
 
 test('English URL serves prerendered English content with language and canonical metadata', async () => {
@@ -21,6 +22,7 @@ test('English URL serves prerendered English content with language and canonical
   assert.match(html, /hreflang="en" href="https:\/\/las44\.pl\/en\/"/)
   assert.match(root, /The Battle of Pecynka/)
   assert.match(root, /The true story/)
+  assert.match(html, /Stowarzyszenie Obrazy Historii/)
   assert.doesNotMatch(root, /Najczęstsze pytania/)
 })
 

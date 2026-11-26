@@ -3,9 +3,10 @@ import { useCopy } from '../content/locale'
 import type { Locale } from '../content/locale'
 import { cookieCopy, cookiePolicyUrl } from '../content/cookies'
 
-export function Footer({ contact, producer, donations, logo, facebookUrl, youtubeUrl, locale, homeHref = '#top', onCookieSettings }: {
+export function Footer({ contact, producer, association, donations, logo, facebookUrl, youtubeUrl, locale, homeHref = '#top', onCookieSettings }: {
   contact: SiteConfig['contact']
   producer: SiteConfig['producer']
+  association: SiteConfig['association']
   donations: SiteConfig['donations']
   logo: string
   facebookUrl: string
@@ -25,10 +26,17 @@ export function Footer({ contact, producer, donations, logo, facebookUrl, youtub
       <div className="footer__information">
         <div className="footer__producer">
           <span className="footer__label">{t.filmProducer}</span>
-          <strong>{producer.name}</strong>
-          <address>{producer.address}</address>
-          <span>NIP {producer.nip} · REGON {producer.regon}</span>
-          <span>KRS {producer.krs}</span>
+          <div className="footer__producer-entity">
+            <strong>{producer.name}</strong>
+            <address>{producer.address}</address>
+            <span>NIP {producer.nip} · REGON {producer.regon}</span>
+            <span>KRS {producer.krs}</span>
+          </div>
+          <div className="footer__producer-entity">
+            <strong>{association.name}</strong>
+            <span>NIP {association.nip} · REGON {association.regon}</span>
+            <span>{t.associationRegister} {association.registryNumber} · {association.registryAuthority}</span>
+          </div>
         </div>
         <section className="footer__donations" aria-label={t.donationsHeading}>
           <h2>{t.donationsHeading}</h2>

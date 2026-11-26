@@ -119,11 +119,14 @@ describe('primary visitor flow', () => {
     render(<App />)
 
     const footer = screen.getByRole('contentinfo')
-    expect(footer).toHaveTextContent('Producent filmu')
+    expect(footer).toHaveTextContent('Producenci filmu')
     expect(footer).toHaveTextContent('Space Films Sp. z o.o.')
+    expect(footer).toHaveTextContent('Stowarzyszenie Obrazy Historii')
     expect(footer).toHaveTextContent('NIP 5213913394')
     expect(footer).toHaveTextContent('KRS 0000869613')
-    expect(footer).toHaveTextContent('franek@spacefilms.pl')
+    expect(footer).toHaveTextContent('NIP 5322129699')
+    expect(footer).toHaveTextContent('REGON 546200868')
+    expect(footer).toHaveTextContent('franek@obrazyhistorii.org.pl')
     expect(footer).not.toHaveTextContent('Regulamin')
     expect(footer).not.toHaveTextContent('Polityka prywatności')
     expect(screen.getByRole('link', { name: 'LAS 44 na Facebooku' })).toHaveAttribute('href', 'https://www.facebook.com/profile.php?id=61588352177926')
@@ -151,7 +154,7 @@ describe('primary visitor flow', () => {
     expect(faq).toHaveTextContent('Termin premiery zależy od zebrania środków')
     expect(faq).toHaveTextContent('żeby „LAS 44” trafił do kin')
     expect(faq).toHaveTextContent('podniesiemy cel zbiórki')
-    expect(faq.querySelector('details:nth-child(5) a')).toHaveAttribute('href', 'mailto:franek@spacefilms.pl')
+    expect(faq.querySelector('details:nth-child(5) a')).toHaveAttribute('href', 'mailto:franek@obrazyhistorii.org.pl')
   })
 
   it('offers a share link and a direct Facebook share option', async () => {

@@ -87,6 +87,13 @@ export type SiteConfig = {
     regon: string
     krs: string
   }
+  association: {
+    name: string
+    nip: string
+    regon: string
+    registryNumber: string
+    registryAuthority: string
+  }
   donations: {
     recipient: string
     accountNumber: string
@@ -297,12 +304,12 @@ export const siteConfig: SiteConfig = {
     },
     { status: 'pending-content', title: 'Kiedy film będzie gotowy?', answer: 'Termin premiery zależy od zebrania środków i harmonogramu produkcji. Podamy go, gdy będziemy mogli potwierdzić realną datę.' },
     { status: 'pending-content', title: 'Gdzie będzie można go zobaczyć?', answer: 'Chcemy, żeby „LAS 44” trafił do kin, i zrobiliśmy pierwszy krok w tym kierunku.', answerEmphasis: 'Rafael Film wyraził wstępne zainteresowanie dystrybucją kinową filmu w Polsce.' },
-    { status: 'pending-content', title: 'Czy film można wesprzeć jako firma?', answer: 'Tak — zapraszamy firmy zainteresowane wsparciem lub współpracą sponsorską. Napisz na franek@spacefilms.pl.' },
+    { status: 'pending-content', title: 'Czy film można wesprzeć jako firma?', answer: 'Tak — zapraszamy firmy zainteresowane wsparciem lub współpracą sponsorską. Napisz na franek@obrazyhistorii.org.pl.' },
     { status: 'pending-content', title: 'Czy mogę wesprzeć film bezpośrednim przelewem?', bankTransfer: true },
     { status: 'pending-content', title: 'Co stanie się, jeżeli zbiórka przekroczy cel?', answer: 'Obecny cel to minimalna kwota potrzebna na przygotowanie i realizację zdjęć. Jeśli ją osiągniemy, podniesiemy cel zbiórki — większy budżet pozwoli nam lepiej dopracować film i podnieść jakość realizacji.' },
   ],
   contact: {
-    email: 'franek@spacefilms.pl',
+    email: 'franek@obrazyhistorii.org.pl',
   },
   producer: {
     name: 'Space Films Sp. z o.o.',
@@ -311,9 +318,16 @@ export const siteConfig: SiteConfig = {
     regon: '387617634',
     krs: '0000869613',
   },
+  association: {
+    name: 'Stowarzyszenie Obrazy Historii',
+    nip: '5322129699',
+    regon: '546200868',
+    registryNumber: '77',
+    registryAuthority: 'Starosta Otwocki',
+  },
   donations: {
-    recipient: 'Space Films sp. z o.o.',
-    accountNumber: '35 1140 2004 0000 3602 8718 7339',
+    recipient: 'Stowarzyszenie Obrazy Historii',
+    accountNumber: '64 1020 1127 0000 1502 0490 2054',
     reference: 'Darowizna na film LAS44',
   },
 }

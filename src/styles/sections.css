@@ -656,6 +656,15 @@
   color: #a7aca5;
 }
 
+.footer__producer-entity {
+  display: grid;
+  gap: 0.42rem;
+}
+
+.footer__producer-entity + .footer__producer-entity {
+  margin-top: 0.75rem;
+}
+
 .footer__producer strong {
   color: var(--paper);
   font-size: 0.9rem;
