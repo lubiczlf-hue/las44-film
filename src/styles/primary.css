@@ -207,7 +207,7 @@
 }
 
 .hero__featured-patron {
-  width: min(12.8rem, 100%);
+  width: min(11.52rem, 100%);
   margin-bottom: 0.6rem;
 }
 
@@ -676,7 +676,7 @@
   }
 
   .hero__featured-patron {
-    width: min(8.5rem, 100%);
+    width: min(7.65rem, 100%);
     margin-bottom: 0.35rem;
   }
 
@@ -686,7 +686,7 @@
   }
 
   .hero__patrons-label {
-    margin-top: 6rem;
+    margin-top: 0;
     margin-bottom: 0.3rem;
     font-size: 0.5rem;
   }
