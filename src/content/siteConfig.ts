@@ -73,7 +73,7 @@ export type SiteConfig = {
   }>
   partners: {
     heading: string
-    logos: Array<{ src: string; alt: string; href: string; showInHero?: boolean; invertOnDark?: boolean }>
+    logos: Array<{ src: string; alt: string; href: string; featured?: boolean; showInHero?: boolean; invertOnDark?: boolean }>
     distribution: { logo: string; href: string; heading: string; description: string }
   }
   faq: PendingContent[]
@@ -241,6 +241,12 @@ export const siteConfig: SiteConfig = {
       description: 'Rafael Film wyraził wstępne zainteresowanie dystrybucją kinową filmu „Las ’44” w Polsce.',
     },
     logos: [
+      {
+        src: '/media/patron-burmistrz-ostrow-mazowiecka.png',
+        alt: 'Honorowy Patronat Burmistrza Miasta Ostrów Mazowiecka',
+        href: 'https://www.ostrowmaz.pl/',
+        featured: true,
+      },
       {
         src: '/media/patron-dom-pileckich.png',
         alt: 'Muzeum Dom Rodziny Pileckich',

@@ -206,6 +206,17 @@
   letter-spacing: 0.06em;
 }
 
+.hero__featured-patron {
+  width: min(30rem, 100%);
+  margin-bottom: 0.6rem;
+}
+
+.hero__featured-patron img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .hero__patrons {
   display: flex;
   align-items: center;
@@ -664,12 +675,18 @@
     margin-bottom: 0.8rem;
   }
 
+  .hero__featured-patron {
+    width: min(20rem, 100%);
+    margin-bottom: 0.35rem;
+  }
+
   .hero__patron {
     width: 3.414rem;
     height: 2.202rem;
   }
 
   .hero__patrons-label {
+    margin-top: 6rem;
     margin-bottom: 0.3rem;
     font-size: 0.5rem;
   }

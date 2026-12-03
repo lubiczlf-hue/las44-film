@@ -385,6 +385,24 @@
   text-transform: uppercase;
 }
 
+.partners__logo--featured {
+  justify-items: start;
+  margin-bottom: 1.5rem;
+}
+
+.partners__logo--featured .partners__mark {
+  width: min(34rem, 100%);
+  height: auto;
+}
+
+.partners__logo--featured .partners__mark img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  max-height: none;
+}
+
 .partners__logos {
   display: grid;
   max-width: 65rem;
@@ -851,6 +869,16 @@
   .partners__mark img {
     max-width: 90%;
     max-height: 5.8rem;
+  }
+
+  .partners__logo--featured .partners__mark {
+    width: min(22rem, 100%);
+    height: auto;
+  }
+
+  .partners__logo--featured .partners__mark img {
+    max-width: 100%;
+    max-height: none;
   }
 
   .partners__logos--supporting {

@@ -111,6 +111,7 @@ export const englishSiteConfig: SiteConfig = {
     logos: siteConfig.partners.logos.map((logo, index) => ({
       ...logo,
       alt: [
+        'Honorary Patronage of the Mayor of Ostrów Mazowiecka',
         'Muzeum Dom Rodziny Pileckich — Pilecki Family Home Museum',
         'Muzeum Żołnierzy Wyklętych i Więźniów Politycznych PRL — Museum of the Cursed Soldiers and Political Prisoners',
         'Muzeum Żołnierzy Wyklętych — Museum of the Cursed Soldiers',

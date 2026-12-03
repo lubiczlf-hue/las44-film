@@ -175,7 +175,9 @@ it('places Rafael Film above the project partner and keeps patron logos separate
   const section = document.getElementById('patroni') as HTMLElement
   const logos = section.querySelectorAll('.partners__logo img')
 
-  expect(logos).toHaveLength(5)
+  expect(logos).toHaveLength(6)
+  expect(logos[0]).toHaveAttribute('src', '/media/patron-burmistrz-ostrow-mazowiecka.png')
+  expect(logos[0].closest('.partners__logo')).toHaveClass('partners__logo--featured')
   expect(within(section).getByText('Patronat honorowy')).toBeInTheDocument()
   expect(within(section).getByText('Partnerzy projektu')).toBeInTheDocument()
   const distribution = section.querySelector('.partners__distribution') as HTMLElement
@@ -187,11 +189,12 @@ it('places Rafael Film above the project partner and keeps patron logos separate
   expect(distribution).toHaveTextContent('Rafael Film wyraził wstępne zainteresowanie dystrybucją kinową filmu „Las ’44” w Polsce.')
   expect(section.querySelector('.partners__logos')!.compareDocumentPosition(distribution) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
   expect(distribution.compareDocumentPosition(section.querySelector('.partners__supporting')!) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy()
-  expect(logos[1]).toHaveAttribute('src', '/media/patron-muzeum-wiezniow-transparent.png')
-  expect(logos[2]).toHaveAttribute('src', '/media/patron-muzeum-wykletych-official-white.png')
-  expect(logos[3]).toHaveAttribute('src', '/media/muzeum-armii-krajowej.svg')
-  expect(logos[4]).toHaveAttribute('src', '/media/grh-zryw-white.png')
+  expect(logos[2]).toHaveAttribute('src', '/media/patron-muzeum-wiezniow-transparent.png')
+  expect(logos[3]).toHaveAttribute('src', '/media/patron-muzeum-wykletych-official-white.png')
+  expect(logos[4]).toHaveAttribute('src', '/media/muzeum-armii-krajowej.svg')
+  expect(logos[5]).toHaveAttribute('src', '/media/grh-zryw-white.png')
   expect(document.querySelectorAll('.hero__patron img')).toHaveLength(4)
+  expect(document.querySelector('.hero__featured-patron img')).toHaveAttribute('src', '/media/patron-burmistrz-ostrow-mazowiecka.png')
   logos.forEach((logo) => {
     expect(logo.parentElement).toHaveClass('partners__mark')
     expect(logo.closest('.partners__logo')).not.toBeNull()
@@ -204,6 +207,7 @@ it('opens each patron and partner website from its logo in a new tab', () => {
 
   const section = document.getElementById('patroni') as HTMLElement
   const destinations = new Map([
+    ['Honorowy Patronat Burmistrza Miasta Ostrów Mazowiecka', 'https://www.ostrowmaz.pl/'],
     ['Muzeum Dom Rodziny Pileckich', 'https://muzeumpileckich.pl/'],
     ['Muzeum Żołnierzy Wyklętych i Więźniów Politycznych PRL', 'https://rakowiecka37.pl/'],
     ['Muzeum Żołnierzy Wyklętych', 'https://muzeumzolnierzywykletych.pl/'],

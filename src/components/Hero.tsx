@@ -2,7 +2,7 @@ import { useCopy } from '../content/locale'
 
 type HeroProps = {
   logo: string
-  patrons: Array<{ src: string; alt: string; invertOnDark?: boolean }>
+  patrons: Array<{ src: string; alt: string; featured?: boolean; invertOnDark?: boolean }>
   content: {
     eyebrow: string
     headline: string
@@ -25,8 +25,13 @@ export function Hero({ content, logo, patrons, supportHref, facebookUrl }: HeroP
       <div className="hero__content">
         <p className="hero__eyebrow">{content.eyebrow}</p>
         <p className="hero__patrons-label">{t.honoraryPatronage}</p>
+        {patrons.filter((patron) => patron.featured).map((patron) => (
+          <div className="hero__featured-patron" key={patron.src}>
+            <img src={patron.src} alt={patron.alt} />
+          </div>
+        ))}
         <div className="hero__patrons" aria-label={t.supportingInstitutions}>
-          {patrons.map((patron, index) => (
+          {patrons.filter((patron) => !patron.featured).map((patron, index) => (
             <span className={`hero__patron hero__patron--${index + 1}`} key={patron.src}>
               <img className={patron.invertOnDark ? 'patron-logo--inverted' : undefined} src={patron.src} alt={patron.alt} />
             </span>
