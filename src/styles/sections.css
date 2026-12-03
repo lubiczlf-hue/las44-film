@@ -391,7 +391,7 @@
 }
 
 .partners__logo--featured .partners__mark {
-  width: min(34rem, 100%);
+  width: min(14.5rem, 100%);
   height: auto;
 }
 
@@ -872,7 +872,7 @@
   }
 
   .partners__logo--featured .partners__mark {
-    width: min(22rem, 100%);
+    width: min(9.4rem, 100%);
     height: auto;
   }
 
