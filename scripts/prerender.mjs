@@ -57,10 +57,8 @@ try {
     image: 'https://las44.pl/media/las44-social-cover.jpg',
     description: 'An original feature film inspired by Jerzy Godwod’s memories and the 1944 Battle of Pecynka in Puszcza Biała.',
     inLanguage: 'en',
-    productionCompany: [
-      { '@type': 'Organization', name: 'Space Films Sp. z o.o.' },
-      { '@type': 'Organization', name: 'Stowarzyszenie Obrazy Historii' },
-    ],
+    productionCompany: { '@type': 'Organization', name: 'Space Films Sp. z o.o.' },
+    contributor: { '@type': 'Organization', name: 'Stowarzyszenie Obrazy Historii' },
     sameAs: ['https://www.facebook.com/profile.php?id=61588352177926', 'https://www.youtube.com/@FilmLas44'],
   }
   englishHtml = englishHtml.replace(/<script type="application\/ld\+json">.*?<\/script>/, `${originalSchema}${JSON.stringify(englishSchema)}</script>`)

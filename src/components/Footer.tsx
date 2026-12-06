@@ -33,6 +33,7 @@ export function Footer({ contact, producer, association, donations, logo, facebo
             <span>KRS {producer.krs}</span>
           </div>
           <div className="footer__producer-entity">
+            <span className="footer__label">{t.mainProjectPartner}</span>
             <strong>{association.name}</strong>
             <span>NIP {association.nip} · REGON {association.regon}</span>
             <span>{t.associationRegister} {association.registryNumber} · {association.registryAuthority}</span>

@@ -119,7 +119,8 @@ describe('primary visitor flow', () => {
     render(<App />)
 
     const footer = screen.getByRole('contentinfo')
-    expect(footer).toHaveTextContent('Producenci filmu')
+    expect(footer).toHaveTextContent('Producent filmu')
+    expect(footer).toHaveTextContent('Partner główny projektu')
     expect(footer).toHaveTextContent('Space Films Sp. z o.o.')
     expect(footer).toHaveTextContent('Stowarzyszenie Obrazy Historii')
     expect(footer).toHaveTextContent('NIP 5213913394')

@@ -19,7 +19,7 @@ it('shows the exact donation transfer details in the Polish footer', () => {
 it('places the donation details immediately to the right of the producer details', () => {
   render(<App />)
   const footer = within(screen.getByRole('contentinfo'))
-  const producer = footer.getByText('Producenci filmu').closest('.footer__producer')
+  const producer = footer.getByText('Producent filmu').closest('.footer__producer')
   const donations = footer.getByRole('region', { name: 'Darowizny na produkcję filmu LAS44' })
 
   expect(producer?.parentElement).toHaveClass('footer__information')
@@ -32,6 +32,8 @@ it('shows the same account and Polish transfer reference in the English footer',
   const footer = within(screen.getByRole('contentinfo'))
 
   expect(footer.getByText('Donations towards the production of LAS44')).toBeInTheDocument()
+  expect(footer.getByText('Film producer')).toBeInTheDocument()
+  expect(footer.getByText('Lead project partner')).toBeInTheDocument()
   expect(footer.getAllByText('Stowarzyszenie Obrazy Historii')).toHaveLength(2)
   expect(footer.getByText(accountNumber)).toBeInTheDocument()
   expect(footer.getByText('Transfer reference: “Darowizna na film LAS44”')).toBeInTheDocument()
