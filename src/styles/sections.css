@@ -488,7 +488,7 @@
 
 .partners__lead-link {
   display: block;
-  width: min(16rem, 100%);
+  width: min(8rem, 100%);
   transition: opacity 180ms ease;
 }
 
