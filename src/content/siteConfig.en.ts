@@ -103,6 +103,7 @@ export const englishSiteConfig: SiteConfig = {
   ],
   partners: {
     heading: 'Patrons and sponsors',
+    leadPartner: siteConfig.partners.leadPartner,
     distribution: {
       ...siteConfig.partners.distribution,
       heading: 'Cinema distribution',

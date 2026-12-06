@@ -32,6 +32,12 @@ export function Partners({ content }: { content: SiteConfig['partners'] }) {
           </a>
           <p>{content.distribution.description}</p>
         </div>
+        <div className="partners__lead">
+          <p className="partners__group-label">{t.mainProjectPartner}</p>
+          <a className="partners__lead-link" href={content.leadPartner.href} target="_blank" rel="noopener noreferrer">
+            <img className="patron-logo--inverted" src={content.leadPartner.logo} alt={content.leadPartner.alt} loading="lazy" />
+          </a>
+        </div>
         {content.logos.some((logo) => logo.showInHero === false) && (
           <div className="partners__supporting">
             <p className="partners__group-label">{t.projectPartners}</p>

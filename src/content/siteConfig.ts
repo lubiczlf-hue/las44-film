@@ -75,6 +75,7 @@ export type SiteConfig = {
     heading: string
     logos: Array<{ src: string; alt: string; href: string; featured?: boolean; showInHero?: boolean; invertOnDark?: boolean }>
     distribution: { logo: string; href: string; heading: string; description: string }
+    leadPartner: { logo: string; alt: string; href: string }
   }
   faq: PendingContent[]
   contact: {
@@ -239,6 +240,11 @@ export const siteConfig: SiteConfig = {
       href: 'https://rafaelfilm.pl/',
       heading: 'Dystrybucja kinowa',
       description: 'Rafael Film wyraził wstępne zainteresowanie dystrybucją kinową filmu „Las ’44” w Polsce.',
+    },
+    leadPartner: {
+      logo: '/media/obrazy-historii-logo.png',
+      alt: 'Stowarzyszenie Obrazy Historii',
+      href: 'https://obrazyhistorii.org.pl/',
     },
     logos: [
       {

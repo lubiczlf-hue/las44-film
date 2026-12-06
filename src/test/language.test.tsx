@@ -32,8 +32,10 @@ it('renders a fully English page with a direct link back to Polish', () => {
   expect(screen.getByRole('button', { name: 'Share' })).toBeInTheDocument()
   const partners = document.getElementById('patroni') as HTMLElement
   expect(partners).toHaveTextContent('Rafael Film has expressed preliminary interest in distributing “LAS 44” in Polish cinemas.')
+  expect(partners).toHaveTextContent('Lead project partner')
   expect(partners).toHaveTextContent('Project partners')
-  expect(partners.querySelectorAll('a[target="_blank"]')).toHaveLength(7)
+  expect(partners.querySelectorAll('a[target="_blank"]')).toHaveLength(8)
+  expect(screen.getByRole('link', { name: 'Stowarzyszenie Obrazy Historii' })).toHaveAttribute('href', 'https://obrazyhistorii.org.pl/')
   expect(screen.getByRole('link', { name: 'Honorary Patronage of the Mayor of Ostrów Mazowiecka' })).toHaveAttribute('href', 'https://www.ostrowmaz.pl/')
   expect(screen.getByRole('link', { name: 'Muzeum Armii Krajowej — Home Army Museum in Kraków' })).toHaveAttribute('href', 'https://muzeum-ak.pl/')
   expect(screen.getByRole('link', { name: 'Grupa Rekonstrukcji Historycznej Zryw — Zryw Historical Reenactment Group' })).toHaveAttribute(

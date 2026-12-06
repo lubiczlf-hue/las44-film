@@ -480,6 +480,33 @@
   line-height: 1.55;
 }
 
+.partners__lead {
+  margin-top: clamp(2rem, 4vw, 4rem);
+  padding-top: 2rem;
+  border-top: 1px solid var(--line);
+}
+
+.partners__lead-link {
+  display: block;
+  width: min(16rem, 100%);
+  transition: opacity 180ms ease;
+}
+
+.partners__lead-link:hover {
+  opacity: 0.8;
+}
+
+.partners__lead-link:focus-visible {
+  outline: 2px solid var(--gold-soft);
+  outline-offset: 4px;
+}
+
+.partners__lead-link img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .partners__supporting {
   margin-top: clamp(2rem, 4vw, 4rem);
 }
