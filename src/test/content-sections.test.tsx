@@ -194,7 +194,7 @@ it('places Rafael Film above the project partner and keeps patron logos separate
   expect(logos[4]).toHaveAttribute('src', '/media/muzeum-armii-krajowej.svg')
   expect(logos[5]).toHaveAttribute('src', '/media/grh-zryw-white.png')
   expect(document.querySelectorAll('.hero__patron img')).toHaveLength(4)
-  expect(document.querySelector('.hero__featured-patron img')).toHaveAttribute('src', '/media/patron-burmistrz-ostrow-mazowiecka.png')
+  expect(document.querySelector('.hero__featured-patron')).toBeNull()
   logos.forEach((logo) => {
     expect(logo.parentElement).toHaveClass('partners__mark')
     expect(logo.closest('.partners__logo')).not.toBeNull()
